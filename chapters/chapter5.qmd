@@ -1,29 +1,44 @@
 ---
-title: "Chapter 5 --- Inner products and orthogonality"
+title: "Hoofdstuk 5 --- Inwendige producten en orthogonaliteit"
+description: "Bilineaire en sesquilineaire vormen, Hilbertruimten, orthogonale projectie, expansiestelling, Gram-Schmidt, Riesz, toegevoegde, zelftoegevoegde, unitaire en normale operatoren, kleinste kwadraten"
+order: 5
 author: "Jutho Haegeman"
-date: "11/19/2025"
+date: "12/01/2026"
 ---
 
-# Summary
+# Samenvatting
 
-This important chapter introduces the concept of an inner product and the structures that follows from it, notabily, the concept of orthogonality and orthogonal projections. In particular, working with a basis in an infinite-dimensional vector space becomes more easy with an inner product (and associated norm) instead of "just a norm", when using orthogonality. In a Hilbert space (=metric complete inner product space), a set of vectors that is complete (the linear span defines a dense subspace) can be turned into an orthonormal set (using Gram-Schmidt) which then defines a basis (expansion theorem). Linear maps and linear operators between Hilbert spaces can also have more structure. Bounded linear functionals (elements from the dual space) are one-to-one associated with vectors in the primal space via the inner product. Bounded linear maps have adjoints. Linear operators can satisfy relations with their adjoint, e.g. they can be equal (self-adjoint), the adjoint can be the inverse (unitary) or they can commute with the adjoint (normal), which then imposes particular constraints on the spectrum and the eigenvectors. On the practical side, the orthogonal projection allows to construct least square solutions to overdetermined systems.
+Dit belangrijke hoofdstuk introduceert het inwendig product en de structuur die eruit volgt.
+Als proloog bekijken we bilineaire en sesquilineaire vormen; een inwendig product is een positief definiete hermitische sesquilineaire vorm.
+Een inwendig product geeft niet alleen een norm, maar ook "hoeken", en in het bijzonder orthogonaliteit en orthogonale projecties: de orthogonale projectie op een gesloten deelruimte is de beste benadering binnen die deelruimte.
+In een oneindig-dimensionale ruimte is werken met een basis veel eenvoudiger met een inwendig product dan met "enkel een norm": in een Hilbertruimte (= complete inwendig productruimte) kan een complete verzameling via Gram-Schmidt orthonormaal gemaakt worden, en een complete orthonormale verzameling vormt dan een basis (expansiestelling).
+Begrensde lineaire functionalen (de duale ruimte) komen één-op-één overeen met vectoren via het inwendig product (representatiestelling van Riesz).
+Begrensde lineaire afbeeldingen hebben een toegevoegde; operatoren kunnen gelijk zijn aan hun toegevoegde (zelftoegevoegd), de toegevoegde kan hun inverse zijn (unitair), of ze kunnen ermee commuteren (normaal), wat sterke beperkingen oplegt aan het spectrum en de eigenvectoren.
+Praktisch laat de orthogonale projectie toe om de kleinste-kwadratenoplossing van een overgedetermineerd stelsel te construeren.
 
-# Not covered in class
+# Niet of minder behandeld in de les
 
-Chapter 5 is one of the most important chapters of the course and has been covered completely. 
+Hoofdstuk 5 is een van de belangrijkste hoofdstukken van de cursus en werd volledig behandeld. Enkel het bewijs van de polarisatie-identiteit (Stelling 5.6) is niet belangrijk.
 
-# Important concepts
+# Belangrijke begrippen
 
-* Bilinear form, sesquilinear form, quadratic form, symmetric and Hermitian, degenerate, positive (semi)definite versus indefinite, matrix congruence (= basis transform for bilinear forms)
-* Inner product, standard/Euclidean inner product (in $\mathbb{C}^n$, in $\ell^2$, in $L^2$), metric/Gram matrix, inner product norm, continuity of the inner product, Hilbert space (=metric complete inner product space)
-* Orthogonality, orthonormal set, orthogonal complement, orthogonal projection, orthogonal direct sum decomposition, orthogonal projector
-* Orthonormal basis, Plancherel/Parseval identity, Gram-Schmidt orthonormalisation, QR decomposition
-* Riesz representation theorem: (Anti)-isomorphism between dual space (= bounded linear functionals) and original Hilbert space
-* Bounded linear maps, operator norm expressed using inner product, bounded linear maps have closed kernels
-* Adjoint of a linear map, self-adjoint operators, isometric and unitary maps, normal operator
-* Least squares solution, Moore-Penrose pseudoinverse
+* Bilineaire en sesquilineaire vorm, (anti)symmetrisch en (anti)hermitisch, positief definiet (Def. 5.1--5.11)
+* Inwendig product (Def. 5.12) en Hilbertruimte (Def. 5.14)
+* Orthogonaal complement (Def. 5.18) en orthogonale projector (Def. 5.19)
+* Orthonormale basis, Gram-Schmidt en QR-decompositie (Def. 5.20--5.21)
+* Toegevoegde afbeelding (Def. 5.22); zelftoegevoegde (Def. 5.23), unitaire en normale (Def. 5.24) operatoren
+* Kleinste-kwadratenoplossing en pseudo-inverse (Def. 5.26--5.27)
 
-# For applications / exercises
+# Belangrijke resultaten
 
-* Computing inner products, applying Gram-Schmidt (e.g. with custom inner products or between functions in a function space)
-* Knowing and using the properties of self-adjoint and normal operators
+* Ongelijkheid van Cauchy-Schwarz (Stelling 5.2)
+* Projectiestelling (Stelling 5.13, Cor. 5.14)
+* Expansiestelling (Stelling 5.23) en Parseval (Cor. 5.24)
+* Representatiestelling van Riesz (Stelling 5.27)
+* Eigenschappen van normale operatoren (Prop. 5.33--5.37)
+
+# Voor de oefeningen
+
+* Inwendige producten berekenen en Gram-Schmidt toepassen, bv. met een aangepast inwendig product of voor functies in een functieruimte
+* Orthogonale projecties en kleinste-kwadratenoplossingen berekenen
+* De eigenschappen van zelftoegevoegde, unitaire en normale operatoren kennen en gebruiken

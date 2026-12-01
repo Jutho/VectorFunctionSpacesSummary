@@ -1,34 +1,36 @@
 ---
-title: "Chapter 1 --- Elementary algebraic structures"
+title: "Hoofdstuk 1 --- Elementaire algebraïsche structuren"
+description: "Verzamelingen, groepen, ringen en velden, vectorruimten, basis en dimensie, directe som en quotiëntruimte, algebra's"
+order: 1
 author: "Jutho Haegeman"
-date: "09/23/2025"
+date: "12/01/2026"
 ---
 
-# Summary
+# Samenvatting
 
-This chapter lists the basic mathematical structures and terminology that we will need and use, and doing so, also specifies the convention and notations that we will use for those. This should be almost completely repition; there will be no direct theory questions about this, but you should of course be able to use and understand this terminology
+Dit hoofdstuk zet de wiskundige basisstructuren op een rij die we doorheen de cursus gebruiken, en legt daarbij ook de conventies en notaties vast.
+Het is grotendeels herhaling: verzamelingen, afbeeldingen en relaties, groepen, ringen en velden, en vooral vectorruimten, met lineaire combinaties, compleetheid (opspannende verzamelingen), lineaire onafhankelijkheid, basis en dimensie.
+Daarna volgen de constructies om met deelruimten te werken (som, directe som, complement, quotiëntruimte) en tot slot het begrip algebra.
+Er komen geen rechtstreekse theorievragen over louter herhaling, maar je moet deze terminologie wel vlot begrijpen en gebruiken.
 
-# Not convered in class
+# Niet of minder behandeld in de les
 
-Section 1.2.3 and 1.2.4 were only partially covered in class. We have only introduced group actions (and representations as special case), but not discussed the different properties it can have (faithful, free, transitive), nor the associated concepts of orbits and stabilizer subgroups. We have discussed the kernel of a group homomorphism and the special role of normal subgroups and quotient groups, but we have not at all discussed exact sequences.
+* Subsectie 1.2.3 (*Group actions*): enkel het begrip groepsactie (en representatie als speciaal geval) werd kort geïntroduceerd.
 
-# Important concepts
+# Belangrijke begrippen
 
-* Set, subset, intersection, union
-* Map, domain, codomain, argument, image, injective, surjective, bijective
-* Set cardinality: finite, countably infinite, uncountable $=$ uncountably infinite
-* Equivalence relation (and partial order relation)
-* Binary operation, associativity, commutativity, neutral element and inverses
-* Group, subgroup
-* Structure preserving map $=$ homomorphism, isomorphism, endomorphism, automorphism group
-* kernel of a group homomorphism, normal subgroup
-* Permutation, parity or signature of permutation
-* Ring, field
-* Vector space, linear combination, linear span, complete set, linear independence, basis, dimension, coordinates (coordinate isomorphism)
-* Linear map, linear operator, linear transformation, general linear group
-* Subspace, disjoint subspaces, direct sum, complement, codimension, quotient space,
-* Algebra, commutator
+* Groep (Def. 1.8), groepshomomorfisme (Def. 1.10), kern en normaaldeler, quotiëntgroep (Prop. 1.3)
+* Veld (Def. 1.16) en vectorruimte (Def. 1.18), deelruimte (Def. 1.19)
+* Lineaire span, complete verzameling, lineaire onafhankelijkheid, basis en dimensie (Def. 1.22--1.26), coördinaten (Def. 1.27)
+* Directe som en complement (Def. 1.31--1.32), quotiëntruimte (Prop. 1.20)
+* Algebra (Def. 1.34)
 
-# For applications / exercises
+# Belangrijke resultaten
 
-Understanding the concepts and being able to recognise the relevant structures for exercises and examples
+* Elke vectorruimte heeft een basis (Prop. 1.8), en in eindige dimensie hebben alle basissen evenveel elementen (Cor. 1.11)
+* Eindig-dimensionale ruimten van dezelfde dimensie zijn isomorf (Prop. 1.12)
+* $\dim(V/W) = \dim(V) - \dim(W)$ (Prop. 1.21)
+
+# Voor de oefeningen
+
+De concepten begrijpen en de relevante structuren herkennen in oefeningen en voorbeelden (is dit een groep, een vectorruimte, een deelruimte, een lineaire afbeelding, ...?).

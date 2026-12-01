@@ -8,8 +8,36 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - text: Hoofdstukken
+        menu:
+          - chapters/chapter1.qmd
+          - chapters/chapter2.qmd
+          - chapters/chapter3.qmd
+          - chapters/chapter4.qmd
+          - chapters/chapter5.qmd
+          - chapters/chapter6.qmd
+          - chapters/chapter7.qmd
+          - chapters/chapter8.qmd
+          - chapters/chapter9.qmd
+  page-navigation: true
+  sidebar:
+    style: docked
+    contents:
+      - index.qmd
+      - section: Hoofdstukken
+        contents:
+          - chapters/chapter1.qmd
+          - chapters/chapter2.qmd
+          - chapters/chapter3.qmd
+          - chapters/chapter4.qmd
+          - chapters/chapter5.qmd
+          - chapters/chapter6.qmd
+          - chapters/chapter7.qmd
+          - chapters/chapter8.qmd
+          - chapters/chapter9.qmd
 
 format:
   html:
     theme: cosmo
     toc: true
+    lang: nl

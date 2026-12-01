@@ -1,30 +1,47 @@
 ---
-title: "Chapter 9 --- Fourier calculus and distributions"
+title: "Hoofdstuk 9 --- Fourieranalyse en distributies"
+description: "Fouriertransformatie, Plancherel, testfuncties en distributies, Dirac-delta, distributionele afgeleide en limieten, getemperde distributies, Poisson-sommatie, sampling"
+order: 9
 author: "Jutho Haegeman"
-date: "12/11/2025"
+date: "12/01/2026"
 ---
 
-# Summary
+# Samenvatting
 
-This chapter introduces the Fourier transform, first in the classical sense (as a unitary operator on $L^2(\mathbb{R})$). Then, the main concepts from the theory of distributions is introduced, which provides the mathematical framework for working with 'generalised functions' such as the Dirac delta 'function'. Within the setting of distributions, we can significantly extend the concept of derivatives, limits, series and Fourier transforms beyond their classical meaning, and we provide several examples of this. Finally, we revisit the different types of Fourier transforms and introduce a fourth type that combines very naturally with the three types that we have already seen. Then, we find various relations between these different types, in which the use of distributions plays a prominent role.
+Dit hoofdstuk introduceert eerst de Fouriertransformatie voor integreerbare functies op $\mathbb{R}$, met haar elementaire eigenschappen, en daarna als unitaire operator op $L^2(\mathbb{R})$ (stelling van Plancherel).
+Vervolgens introduceren we distributies, continue lineaire functionalen op een ruimte van testfuncties, als wiskundig kader voor "veralgemeende functies" zoals de Dirac-delta.
+Daarin krijgen afgeleiden, limieten, reeksen en Fouriertransformaties een betekenis ver voorbij de klassieke: elke distributie is oneindig vaak afleidbaar, limieten zoals Sokhotski-Plemelj en Dirac-rijen worden precies, en via getemperde distributies vinden we onder meer de Poisson-sommatieformule.
+Tot slot herbekijken we de vier types Fouriertransformaties (DFT, Fourierreeks, Fouriertransformatie en discrete-tijd-Fouriertransformatie), met als belangrijk resultaat het samplingtheorema van Shannon-Nyquist en het fenomeen aliasing.
 
-# Not covered in class
+# Niet of minder behandeld in de les
 
-Subsections 9.2.11 and Section 9.4 have not been covered at all, whereas section 9.3 was only mentioned very briefly. None of these need to be known.
+* Subsectie 9.1.3 (*Application: Gaussian distribution and central limit theorem*): de toepassing van de Fouriertransformatie op Gaussische distributies, hun convolutie en de centrale limietstelling werd in de les overgeslagen.
+* Subsectie 9.2.12 (*Convolutions and compact distributions*) werd in de les overgeslagen.
 
-# Important concepts
+Uit beide subsecties komen dus geen vragen.
 
-* Fourier transform and its elementary properties, convolution, Fourier transform as unitary operator on $L^2(\mathbb{R})$, Parseval and Plancherel relation for Fourier transform
-* Fourier transform of Gaussian distribution, characteristic function
-* Test function, compact support, distribution, regular versus singular distribution, Dirac-delta distribution (and its derivatives), Heaviside function/distribution, Cauchy principal value, distributional derivative, distributional limit, distributional Fourier series and Fourier transform
+# Belangrijke begrippen
 
-Not really covered this year:
+* Fouriertransformatie (Def. 9.1--9.2) en convolutie (Def. 9.3)
+* Testfuncties (Def. 9.5) en distributies (Def. 9.7), regulier versus singulier (Def. 9.9), Dirac-delta (Def. 9.10)
+* Distributionele afgeleide (Def. 9.13), Cauchy-hoofdwaarde (Def. 9.14)
+* Distributionele limiet (Def. 9.16), Dirac-rij (Def. 9.17)
+* Dirac's kam (Vgl. (9.99))
+* Getemperde distributie en haar Fouriertransformatie (Def. 9.19, 9.21)
+* De vier types Fouriertransformaties, sampling en aliasing
 
-* Fourier transforms on different domains: discrete Fourier transform, Fourier series, discrete-time Fourier transform, (continuous-time) Fourier transform.
-* Sampling, Nyquist rate, reconstruction via sinc (Whittaker–Shannon interpolation formula).
+# Belangrijke resultaten
 
-# For applications / exercises
+* Eigenschappen van de Fouriertransformatie van een $L^1$-functie: continu, begrensd en verdwijnend op oneindig (Riemann-Lebesgue) (Stelling 9.1)
+* Convolutiestelling (Stelling 9.3)
+* Fouriertransformatie van de afgeleide (Prop. 9.4) en van $x f(x)$ (Prop. 9.5)
+* Relatie tussen gladheid van een functie en het snel afvallen van haar Fouriertransformatie, en omgekeerd
+* Plancherel: de Fouriertransformatie is unitair op $L^2(\mathbb{R})$ (Stelling 9.7, 9.11)
+* Formule van Sokhotski-Plemelj (Stelling 9.16)
+* Poisson-sommatieformule (Stelling 9.19)
+* Samplingtheorema van Shannon-Nyquist (Cor. 9.22, Prop. 9.23)
 
-No exercises on Fourier transforms and distributions this year.
-<!-- * Computing Fourier transforms using the few basic examples and a combination of their elementary properties.
-* Working with the Dirac distribution, Heaviside function, Dirac comb distribution (e.g. scaling or transforming the argument), … -->
+# Voor de oefeningen
+
+* Fouriertransformaties berekenen met behulp van enkele basisvoorbeelden en een combinatie van de elementaire eigenschappen
+* Rekenen met de Dirac-delta, de Heaviside-functie, de Cauchy-hoofdwaarde en Dirac's kam (bv. het argument schalen of transformeren, distributionele afgeleiden berekenen)

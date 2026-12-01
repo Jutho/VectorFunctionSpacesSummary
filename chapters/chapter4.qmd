@@ -1,38 +1,49 @@
 ---
-title: "Chapter 4 --- Norms and distances"
+title: "Hoofdstuk 4 --- Normen en afstanden"
+description: "Hölder-normen, metrische ruimten, convergentie en continuïteit, equivalentie van normen, Banachruimten, operatornormen, spectraalstraal, conditiegetal"
+order: 4
 author: "Jutho Haegeman"
-date: "11/03/2025"
+date: "12/01/2026"
 ---
 
-# Summary
+# Samenvatting
 
-This chapter introduces the concept of a norm, and then discusses at length how this can be used to make sense of limits of sequences of vectors, mostly in infinite-dimensional vector spaces, where there are some surprises and not everything is very intuitive. Then, we discuss the implications for linear maps on such normed vector spaces.
+In $\mathbb{F}^n$ is analyse vanzelfsprekend, in functieruimten niet.
+Dit hoofdstuk introduceert het begrip norm, dat vectoren een lengte en dus de vectorruimte een afstand (metriek) geeft.
+Daarmee kunnen we spreken over convergentie van rijen en reeksen van vectoren, continuïteit, open en gesloten verzamelingen en volledigheid (metrische compleetheid).
+In eindig-dimensionale ruimten is alles intuïtief: alle normen zijn equivalent en de ruimte is altijd compleet.
+In oneindig-dimensionale ruimten zijn er verrassingen: normen zijn niet langer equivalent, en een echte deelruimte kan dicht liggen in de hele ruimte.
+Een complete genormeerde ruimte heet een Banachruimte; daarin kunnen we via convergente reeksen ook een (Schauder)basis definiëren.
+Tot slot bespreken we normen voor lineaire afbeeldingen: begrensdheid is equivalent met continuïteit, en de geïnduceerde operatornorm, de spectraalstraal (formule van Gelfand) en het conditiegetal (gevoeligheid van lineaire stelsels) komen aan bod.
 
-# Not covered in class
+# Niet of minder behandeld in de les
 
-The final part of section 4.1, on compactness was only briefly discussed (from Theorem 4.10 onwards).
-Section 4.2 (Banach spaces) was only discussed at high level, and no results need to be known from this section. 
-Subsections 4.4.1 and 4.4.3 were also skipped, but we have covered subsection 4.4.2 on the condition number and how it gives information about the sensitivity or accuracy of solving linear systems. 
+Alles uit de simpele versie kwam in de les aan bod. Sectie 4.2 (*Banach spaces*) dient vooral om de nodige begrippen en intuïtie op te bouwen; de technische subtiliteiten van Banachruimten verdwijnen grotendeels in het geval van Hilbertruimten (hoofdstuk 5). De resultaten uit sectie 4.2 vormen geen rechtstreeks onderdeel van de theorievragen. De begrippen die er geïntroduceerd worden (zie onderstaand) moet je wel begrijpen.
 
-# Important concepts
+# Belangrijke begrippen
 
-* Norm, Hölder p-norm
-* Metric ($=$ distance), distance in a normed vector space, isometric map, limit of a sequence, continuity of a map, open subset, closed subset, closure, dense subset
-* Equivalence of norms
-* Cauchy sequence, metric completeness (=every Cauchy sequence has limit), Banach space (=metric complete normed vector space), closed subspace, dense subspace, complete set, absolutely converging series, Schauder basis
-* Norm for linear maps, Frobenius norm, bounded map $\equiv$ continuous map, subordinate norm, submultiplicative norm for operators, induced norm ($=$ operator norm), spectral radius
-* Condition number
+* Norm (Def. 4.2), Hölder $p$-norm (Def. 4.3)
+* Convergentie, continuïteit (Def. 4.6), gesloten en dichte deelverzameling
+* Equivalentie van normen (Def. 4.7)
+* Cauchyrij en compleetheid (Def. 4.8--4.9), Banachruimte (Def. 4.10), complete verzameling (Def. 4.11)
+* Begrensde lineaire afbeelding (Def. 4.16) en operatornorm (Def. 4.19)
+* Spectraalstraal (Def. 4.22), conditiegetal (Def. 4.23)
 
-Finite-dimensional vector spaces: all norms are equivalent, always metric complete, finite-dimensional subspaces are always closed
+# Belangrijke resultaten
 
-Infinite-dimensional vector spaces: proper infinite-dimensional subspaces of a Banach space can be dense: there is no intuitive or visual way to interpret this concept, there are vectors which are not in this subspace, but nonetheless they are arbitrary close to it (measured using the norm of the surrounding vector space). 
+* In eindige dimensie zijn alle normen equivalent (Prop. 4.8)
+* Begrensd $\Leftrightarrow$ continu voor lineaire afbeeldingen (Prop. 4.12)
+* De operatornorm is submultiplicatief (Prop. 4.15)
+* Formule van Gelfand voor de spectraalstraal (Prop. 4.19)
 
-Linear maps: continuous if and only if bounded, bounded linear maps with operator norm are metric complete, induced norm is subordinate and submultiplicative, Gelfand formula for spectral radius
+**Eindig-dimensionaal**: alle normen zijn equivalent, de ruimte is altijd compleet, eindig-dimensionale deelruimten zijn altijd gesloten, elke lineaire afbeelding is begrensd.
 
+**Oneindig-dimensionaal**: een echte deelruimte $W$ van een Banachruimte $V$ hoeft niet gesloten te zijn: er kunnen rijen van vectoren in $W$ bestaan die convergeren naar een vector die niet in $W$ ligt. Bovendien kan zo'n deelruimte $W$ zelfs dicht zijn in $V$. Dan kan elke vector van $V$ die niet in $W$ ligt, toch willekeurig dicht (gemeten volgens de norm in $V$) benaderd worden door vectoren uit $W$, en kan je een rij van vectoren in $W$ construeren die die vector als limiet heeft. Daar bestaat geen intuïtief of visueel beeld voor.
 
-# For applications / exercises
+# Voor de oefeningen
 
-* Computing norms
-* Proving inequality relations between standard $p$ norms or computing induced norms for matrices.
+* Normen berekenen
+* Ongelijkheden tussen de standaard $p$-normen bewijzen, of geïnduceerde normen van matrices berekenen
+* Het conditiegetal gebruiken om de gevoeligheid van een lineair stelsel in te schatten
 
-  (But this chapter serves mostly theoretical purposes.)
+Dit hoofdstuk dient verder vooral een theoretisch doel: het legt de basis voor hoofdstuk 5 en de functieruimten in hoofdstuk 8.

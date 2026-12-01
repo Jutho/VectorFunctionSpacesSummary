@@ -1,39 +1,40 @@
 ---
-title: "Chapter 7 --- Function spaces"
+title: "Hoofdstuk 7 --- Unitaire gelijkvormigheid en unitaire equivalentie"
+description: "Unitaire en orthogonale groep, discrete Fouriertransformatie, Schur-decompositie, machtsmethode, singuliere waardendecompositie, pseudo-inverse, lage-rangbenadering, polaire decompositie"
+order: 7
 author: "Jutho Haegeman"
-date: "12/06/2024"
+date: "12/01/2026"
 ---
 
-# Summary
+# Samenvatting
 
-Chapter 7 discusses some of the consequences and issues related to working with functions spaces and infinite-dimensional Hilbert spaces more generally. Many of the results require proofs that are very technical and are beyond the scope of this course (even though they are included in the lecture notes for completeness). The goal is to obtain a certain amount of intuition about what it means to work with functions in $L^2([a,b])$ or $L^2(\mathbb{R})$ (the important Hilbert space for quantum mechanics).
+Unitaire matrices bewaren lengtes en hoeken en hebben conditiegetal 1: ze versterken afrondingsfouten niet en vormen daarom de basis van stabiele numerieke algoritmen.
+Dit hoofdstuk onderzoekt hoe ver je een matrix kan vereenvoudigen met enkel unitaire transformaties.
+Na de unitaire en orthogonale groep en enkele elementaire unitaire transformaties (permutaties en de discrete Fouriertransformatie, die circulante matrices diagonaliseert) komen twee centrale decomposities aan bod.
+Onder unitaire gelijkvormigheid kan elke matrix naar bovendriehoeksvorm gebracht worden (Schur-decompositie); voor normale matrices is die vorm diagonaal. De machtsmethode en deelruimte-iteratie tonen hoe je dat in de praktijk benadert.
+Onder unitaire equivalentie (verschillende unitaire transformaties links en rechts) kan elke matrix diagonaal gemaakt worden met niet-negatieve diagonaalelementen: de singuliere waardendecompositie (SVD).
+De SVD legt de rang, de operatornorm, de Frobeniusnorm en het conditiegetal bloot, geeft de minimum-norm kleinste-kwadratenoplossing en de Moore-Penrose-pseudo-inverse voor willekeurige matrices, de beste lage-rangbenadering (Eckart-Young) en de polaire decompositie.
+Een deel van het materiaal gaat over algoritmische details en dient als achtergrond voor numeriek werk.
 
-This chapter deals with both the question of constructing an orthogonal basis (orthogonal polynomials in sections 7.3 and Fourier series in 7.4). A general function can then be expanded with respect to this basis, and thus gives rise to a sequence of expansion coefficients, which themselves live in the Hilbert space $\ell^2(\mathbb{N})$ or $\ell^2(\mathbb{Z})$. The final two sections discuss the different classes of operators that are relevant for such Hilbert spaces, and their properties, as well as adressing of several of the complications that arise, both with respect to their definition, the definition of the adjoint, and their spectral properties. Most of these issues are discussed in the context of differential operators and the interplay with boundary conditions, which is where they are most relevant in physics applications. The emphasis is on gaining intuition through these examples, rather than on the technical aspects of the general statements. 
+# Niet of minder behandeld in de les
 
-# Not covered in class
+Alles uit de simpele versie kwam in de les aan bod. De numerieke illustraties bij de lage-rangbenadering (Python-voorbeelden) dienen enkel als illustratie.
 
-Section 7.1 was only discussed at high level, and no results from this section need to be known. The specific classes of orthogonal polynomials (subsections 7.3.2 - 7.3.5) where not covered in the theory classes but have been covered as part of the exercises. Subsection 7.3.6 on Gaussian quadrature was covered up to (and including) the proof of Theorem 7.10, but not the remainder of this section, which deals with a more stable way to obtain the coefficients $a^i$. Subsections 7.4.2 and 7.4.3 on convergence properties of the Fourier series and the decay properties of the Fourier coefficients was only discussed at high level, in relation to the Fourier series representation of derivates of functions. Subsection 7.6.1 on compact operators was also discussed only briefly and does not need to be known.
+# Belangrijke begrippen
 
-# Important concepts
+* Unitaire en orthogonale groep (Def. 7.1--7.2)
+* Discrete Fouriertransformatie (Def. 7.4) en circulante matrix (Def. 7.5)
+* Schur-decompositie, machtsmethode (Def. 7.6)
+* Singuliere waardendecompositie (Prop. 7.6, Def. 7.8--7.10)
+* Moore-Penrose-pseudo-inverse (Def. 7.13), polaire decompositie
 
-* Function spaces can be given a proper norm and, for $L^2$, an inner product. The non-trivial step involves `identifying' functions that are equal almost everywhere, as one and the same (technically, working with equivalence classes of functions that are equal almost everywhere).
-* The function space $L^2$ has interesting dense subspaces such as smooth or continuous functions, which are the ones we typically deal with
-* Polynomials are dense (in Hilbert spaces where they are square integrable, either because of a finite interval or because of a proper weight function, or both) and can be turned into an orthogonal basis with a number of interesting properties (recurrence relation and structure of roots=zeros)
-* Trigonometric polynomials are dense = Fourier modes are complete and thus the expansion theorem (Chapter 5) applies; unitary transformation between square integrable functions on an interval, and square summable sequence of Fourier coefficients (Parseval); Fourier coefficients have a number of interesting properties (translation, modulation, scaling, convolutions, …); Fourier series converge faster for smooth functions and have slow convergence for functions with discontinuities (Gibbs phenomenon); relation with discrete Fourier transform
-* Unbounded operators are only defined on a subspace of the full Hilbert space = domain; the interesting class of operators are those for which that domain is still dense (=> no vector is orthogonal to the domain).
-* Also the adjoint of an unbounded operator needs a domain, namely all $w$ for which we can make $\langle w, \hat{A} v \rangle = \langle \hat{A}^\dagger w, v\rangle$ work for all $v$ in the domain of $\hat{A}$. For differential operators, this relates to choosing boundary conditions for $v$ and $w$.
-* Understanding the difference between being Hermitian/symmetric ($\langle w, \hat{A} v \rangle = \langle A w,v\rangle$ for all $v$ and $w$ in domain of $A$) and being self adjoint, again in the case of differential operators.
-* The spectrum of an operator $\hat{A}$ in an infinite-dimensionalHilbert space consists of three parts:
+# Belangrijke resultaten
 
-  - The point spectrum: actual eigenvalues $\lambda$ with normalizable eigenvectors $v$: $\hat{A} v = \lambda v$
-  - The continuous spectrum: values $\lambda$ for which we can find approximate eigenvectors, but no exact eigenvectors that we can properly normalize; we can find $v_\epsilon$ such that $\lVert \hat{A} v_\epsilon - \lambda v_\epsilon \rVert < \epsilon$ for all $\epsilon>0$, but the limit $\epsilon \to 0$ of $v_\epsilon$ is not well defined
-  - The residual spectrum: very unintuitive and related to the fact that, on infinite-dimensional Hilbert spaces $\nu(\hat{A})$ (dimension of the kernel) and $\nu(\hat{A}^\dagger)$ do not need to be the same; the residual spectrum consists of values $\lambda$ for which no eigenvectors or approximate eigenvectors exist, but for which $\overline{\lambda}$ is in the point spectrum of $\hat{A}^\dagger$.
+* Circulante matrices worden gediagonaliseerd door de DFT (Prop. 7.2)
+* Schur-triangulatie (Stelling 7.3); normale matrices zijn unitair diagonaliseerbaar (Prop. 7.4)
+* De SVD geeft rang, normen en conditiegetal (Prop. 7.7--7.10)
+* Minimum-norm kleinste-kwadratenoplossing (Prop. 7.11) en beste lage-rangbenadering (Stelling 7.12--7.13)
 
-* For a self adjoint operator, the residual spectrum is empty, the point spectrum is discrete and associated eigenvectors are orthonormal, and the point and continuous spectrum only contain real numbers.
+# Voor de oefeningen
 
-# For applications / exercises
-
-* Computing inner products and applying Gram-Schmidt to a small set of functions.
-* Deriving relations of specific families orthogonal polynomials, e.g. deriving orthonormalization relation or recurrence relation from generating function.
-* Computing simple Fourier coefficients using the elementary properties
-* Determining whether a (differential) operator with given boundary conditions is symmetric and/or self-adjoint
+De technieken uit dit hoofdstuk zijn vooral relevant voor numeriek werk in lineaire algebra (zie ook *Python for Scientists*), maar af en toe kan er een oefening met pen en papier voorkomen, bv. een SVD, pseudo-inverse of Schur-decompositie van een kleine matrix, of het diagonaliseren van een circulante matrix met de DFT.

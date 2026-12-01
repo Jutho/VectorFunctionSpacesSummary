@@ -1,30 +1,53 @@
 ---
-title: "Chapter 8 --- Linear differential operators"
+title: "Hoofdstuk 8 --- Functieruimten"
+description: "Lebesgue-ruimten, orthogonale veeltermen, Gaussische kwadratuur, Fourierreeksen en convergentie, onbegrensde operatoren, symmetrisch versus zelftoegevoegd, spectraaltheorie"
+order: 8
 author: "Jutho Haegeman"
-date: "12/11/2025"
+date: "12/01/2026"
 ---
 
-# Summary
+# Samenvatting
 
-This chapter provides an in-depth study of differential operators, and their role in the study of linear differential equations with boundary conditions. We discuss how to construct the "formal adjoint" of a differential operator using partial integration, and how it relates to the boundary condition to actually construct the adjoint. We discuss how to decompose the solution of a differential equation in different parts, and how to study the existence and uniqueness of these different contributions. The adjoint plays a role via the Fredholm alternative theorem. Also, we discuss when a second order differential operator is self-adjoint (known as a Sturm-Liouville operator).
+Dit hoofdstuk bespreekt de complicaties van het werken met functieruimten en oneindig-dimensionale Hilbertruimten, met als doel vooral intuïtie op te bouwen; veel technische bewijzen vallen buiten het bestek van de cursus.
+We motiveren eerst waarom de Lebesgue-integraal nodig is om een complete ruimte $L^p$ te krijgen, en waarom functies die bijna overal gelijk zijn geïdentificeerd worden.
+Daarna construeren we orthonormale basissen voor $L^2$: orthogonale veeltermen (met hun recursierelatie, nulpunten, de klassieke families en Gaussische kwadratuur) en Fourierreeksen (met hun eigenschappen, convergentie, het verband tussen gladheid en het verval van de coëfficiënten, het Gibbsfenomeen en het verband met de discrete Fouriertransformatie).
+Tot slot bekijken we operatoren op functieruimten: onbegrensde operatoren zijn slechts op een domein gedefinieerd, wat de definitie van de toegevoegde subtieler maakt en het onderscheid tussen symmetrisch en zelftoegevoegd introduceert, dat voor differentiaaloperatoren samenhangt met de randvoorwaarden. Het spectrum van zulke operatoren bestaat in het algemeen uit meer dan enkel eigenwaarden.
 
-To better understand the role of boundary conditions, we take an extended detour via initial value problems, for which we can formally construct the solution (as a time/path ordered exponential), and we also discuss practical recipes (via a Taylor expansion or a generalisation thereof, known as Frobenius method). We find that we need $p$ boundary conditions for a $p$th order differential equation to be well balanced. Finally then, we can construct the solution to the inhomogeneous differential equation (with homogeneous boundary conditions) using the Green's function.
+# Niet of minder behandeld in de les
 
-# Not covered in class
+* Sectie 8.1 (*Function spaces and norms*) dient als achtergrond en motivatie; er komen geen rechtstreekse theorievragen over. Meerdere resultaten werden zonder bewijs gegeven.
+* In de secties over orthogonale veeltermen en Fourierreeksen werden enkele resultaten zonder bewijs gegeven (compleetheid van de veeltermen, convergentie van de Fourierreeks in $L^1$, exponentieel verval voor analytische functies).
+* Subsectie 8.4.3 (*Smoothness and convergence rate*): de Sobolevruimten $H^p$ (Def. 8.15) en de bijhorende resultaten (o.a. Prop. 8.23) werden niet besproken. Enkel het algemene verband werd behandeld: hoe meer afgeleiden van een functie kwadratisch integreerbaar zijn, hoe sneller haar Fouriercoëfficiënten afvallen.
+* Sectie 8.5 (*Operators on Hilbert spaces*): de gedetailleerde beschouwingen over het domein van onbegrensde operatoren (bij optelling of compositie, of de relaties tussen $\hat{A}$ en $\hat{A}^{\dagger\dagger}$) werden niet besproken.
+* Sectie 8.6 (*Spectral theory*): de bewijzen zijn technisch en niet belangrijk, maar de voorbeelden zijn instructief en relevant.
 
-All sections up to (and including) subsection 8.2.4 have been covered in detail. Subsections 8.2.5, 8.2.6 and 8.2.7 are only important for the resulting recipe for solving differential equations using a Taylor series ansatz, or its generalisation known as Frobenius' method. Subsection 8.2.8 has not been
-covered. We have also covered subsections 8.3.1 and 8.3.2. Subsection 8.3.3, 8.4.3, 8.4.4 and section 8.5 have only been covered very briefly, and from subsection 8.3.3 onwards, there will be no theory questions.
+# Belangrijke begrippen
 
-# Important concepts
+* $L^p$-ruimten: functies die bijna overal gelijk zijn worden geïdentificeerd (Def. 8.2--8.4, 8.8)
+* Orthogonale veeltermen en Gaussische kwadratuur
+* Fouriercoëfficiënten en Fourierreeks (Def. 8.11--8.12)
+* Domein van een operator (Def. 8.21), dicht gedefinieerd (Def. 8.23), toegevoegde van een onbegrensde operator (Def. 8.25)
+* Symmetrisch (Def. 8.26) versus zelftoegevoegd (Def. 8.27)
+* Resolvent $R_\lambda(\hat{A}) = (\hat{A} - \lambda \hat{1})^{-1}$ (Def. 8.30) en resolventverzameling (Def. 8.31): de $\lambda$ waarvoor de resolvent bestaat, dicht gedefinieerd is en begrensd is
+* Spectrum (Def. 8.32): het complement van de resolventverzameling, opgesplitst in drie delen:
+    * Puntspectrum: $\hat{A} - \lambda\hat{1}$ is niet injectief. Dit zijn de echte eigenwaarden $\lambda$, met normeerbare eigenvectoren $\hat{A} v = \lambda v$.
+    * Continu spectrum: $\hat{A} - \lambda\hat{1}$ is injectief met dicht bereik, maar de inverse is onbegrensd. Er bestaan benaderende eigenvectoren maar geen exacte normeerbare eigenvector: er zijn $v_\epsilon$ met $\lVert \hat{A} v_\epsilon - \lambda v_\epsilon \rVert < \epsilon$ voor elke $\epsilon > 0$, maar de limiet $\epsilon \to 0$ bestaat niet.
+    * Residueel spectrum: $\hat{A} - \lambda\hat{1}$ is injectief, maar het bereik is niet dicht. Dit is zeer onintuïtief, en het gevolg van het feit dat $\ker(\hat{A})$ en $\ker(\hat{A}^\dagger)$ in oneindige dimensie niet even groot hoeven te zijn: er zijn geen (benaderende) eigenvectoren, maar $\overline{\lambda}$ ligt in het puntspectrum van $\hat{A}^\dagger$. De verschuivingsoperatoren zijn het standaardvoorbeeld.
 
-* Homogeneous and inhomogeneous (linear) differential equation, homogeneous and inhomogeneous boundary conditions, formal adjoint of a linear differential operator, Sturm-Liouville operator, separated boundary conditions.
-* A $p$th order differential equation is well balanced (likely to have a solution that exists and is unique for any right hand side) if it has exactly $p$ boundary conditions; this is a necessary but not sufficient condition. Having $p$ boundary conditions is also necessary (but not sufficient) to be a self-adjoint operator.
-* Uniqueness is associated with $\mathrm{ker}(\hat{L})$, existence with $\mathrm{ker}(\hat{L}^\dagger)$ (using Fredholm's alternative theorem).
-* Initial value problem, fundamental matrix solution, propagator and time-ordered exponential, Wronskian, Floquet theorem
-* Boundary value problem, Dirichlet and Neumann conditions for second order problems, Green's function, Green's operator as inverse of differential operator, 
+# Belangrijke resultaten
 
-# For applications / exercises
+* Orthogonale veeltermen: drietermsrecursie (Prop. 8.8) en nulpunten (Prop. 8.10)
+* Gaussische kwadratuur: door de knooppunten te kiezen als de nulpunten van de orthogonale veelterm van graad $n$, wordt de kwadratuurregel met $n$ punten exact voor alle veeltermen tot graad $2n-1$ (Stelling 8.12)
+* De Fouriermodes vormen een orthonormale basis van $L^2([0,L])$ (Prop. 8.13); gladheid bepaalt het verval van de Fouriercoëfficiënten (Prop. 8.22)
+* Elementaire eigenschappen van de Fouriercoëfficiënten (Prop. 8.15--8.16) en de convolutiestelling (Prop. 8.17--8.18)
+* Gibbsfenomeen (subsectie 8.4.4): bij een sprongdiscontinuïteit convergeert de Fourierreeks niet uniform; de partiële sommen schieten door met ongeveer 9% van de sprong, ook als het aantal termen naar oneindig gaat
+* Relatie tussen de Fourierreeks en de discrete Fouriertransformatie van samples: aliasing (subsectie 8.4.5)
+* Algemene operatoren: het puntspectrum kan een volledig continu gebied of zelfs het volledige complexe vlak bevatten, en het continu spectrum kan discreet zijn of uit één enkel punt bestaan
+* Zelftoegevoegde operatoren: het spectrum ligt op de reële as, er is geen residueel spectrum (Prop. 8.43), het puntspectrum is aftelbaar en de bijbehorende eigenvectoren zijn orthonormaal (Prop. 8.44)
 
-* Be able to apply the Frobenius method, in particular for second order problems (Remarks 8.25 and 8.26). This requires that you can recognize/identify a regular singular point, and that you can derive the indicial equation. Also applying the simpler version (a Taylor series ansatz) when there is no singular point (coefficient of highest derivative is nowhere zero).
+# Voor de oefeningen
 
-* Understand how to use a Green's function, and how to construct it in the case of a second order problem with separated boundary conditions (p300 - 301, remark 8.30).
+* Inwendige producten berekenen en Gram-Schmidt toepassen op een kleine verzameling functies
+* Relaties afleiden voor specifieke families van orthogonale veeltermen, bv. de orthonormaliteitsrelatie of de recursierelatie uit een genererende functie
+* Eenvoudige Fouriercoëfficiënten berekenen met behulp van de elementaire eigenschappen; het verval van de coëfficiënten koppelen aan de gladheid van de functie
+* Bepalen of een (differentiaal)operator met gegeven randvoorwaarden symmetrisch en/of zelftoegevoegd is

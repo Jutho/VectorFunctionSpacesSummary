@@ -1,25 +1,40 @@
 ---
-title: "Chapter 6 --- Unitary similarity and unitary equivalence"
+title: "Hoofdstuk 6 --- Multilineaire algebra"
+description: "Tensorproduct en universele eigenschap, tensoren en indexnotatie, inwendig product op tensorproducten, tensoralgebra, wedge product en exterieure algebra"
+order: 6
 author: "Jutho Haegeman"
-date: "11/19/2025"
+date: "12/01/2026"
 ---
 
-# Summary
+# Samenvatting
 
-Chapter 6 discusses some of the common matrix decompositions in finite-dimensional linear algebra. A significant fraction of the material deals with algorithmic details and remarks, and serves as background for or addition to e.g. Python for Scientists. Some of its subsections focus on algorithmic or computational considerations, that are not important for either the theory or exercises of this course. However, some of the main theorems regarding Schur decomposition and singular value decomposition are important.
+Bilineaire afbeeldingen zijn lineair in elk argument apart, maar niet lineair op het cartesisch product $V_1 \times V_2$.
+Dit hoofdstuk construeert een nieuwe vectorruimte, het tensorproduct $V_1 \otimes V_2$, waarop elke bilineaire afbeelding wél een lineaire afbeelding wordt.
+Die eigenschap (de universele eigenschap) legt het tensorproduct op isomorfisme na vast; een formele constructie toont aan dat het ook bestaat.
+Vectoren, lineaire functionalen, lineaire afbeeldingen en bilineaire vormen worden zo allemaal tensoren, die we in een basis met indexnotatie (of bra-ketnotatie, of tensordiagrammen) kunnen beschrijven, inclusief hun transformatie onder basistransformaties en tensoroperaties zoals contractie.
+Vervolgens bekijken we het inwendig product op een tensorproduct van inwendig productruimten, het verhogen en verlagen van indices, en het tensorproduct van (oneindig-dimensionale) Hilbertruimten, zoals functies van twee variabelen.
+Tot slot bestuderen we de tensoralgebra, symmetrie onder permutatie van indices, en in het bijzonder antisymmetrische tensoren: het wedge product en de exterieure algebra, met het verband met volume, oriëntatie en de determinant.
 
-# Not covered in class
+# Niet of minder behandeld in de les
 
-Subsection 6.4.4 (practical considerations regarding Schur decomposition), Section 6.5 (Bilinear and Quadratic Forms Revisited) and Section 6.7 (Krylov methods) were not at all covered in class.
+Alles uit de simpele versie kwam in de les aan bod. In sectie 6.3 moeten de definitie van de exterieure algebra (Def. 6.8) en het begrip Hodge-dualiteit (het verband tussen $\Lambda^p(V)$ en $\Lambda^{n-p}(V)$, bv. het vectorproduct in $\mathbb{R}^3$) niet gekend zijn.
 
-# Important concepts
+# Belangrijke begrippen
 
-* Unitary and orthogonal group
-* Discrete Fourier transform as unitary transformation and circulant matrices
-* Schur decomposition and its relation to eigenvalue decomposition for normal matrices
-* Canonical form of a bilinear map, intertia or signature
-* Singular value decomposition: full, thin and compact; relation to rank, operator norm, condition number; applicability in the context of least squares solution (pseudo-inverse), low rank approximations and the polar decomposition
+* Tensorproduct van vectorruimten en de universele eigenschap (Def. 6.1--6.2)
+* Tensorproduct van lineaire afbeeldingen (Def. 6.3), Kronecker-product
+* Tensoren, indexnotatie en contractie; basistransformaties van tensoren
+* Inwendig product op een tensorproduct; indices verhogen en verlagen
+* Antisymmetrische tensoren (Def. 6.5) en wedge product (Def. 6.7)
 
-# For applications / exercises
+# Belangrijke resultaten
 
-Techniques from Chapter 6 are mostly relevant for numerical work in linear algebra, though the occasional pen and paper exercise can appear
+* Het tensorproduct is uniek op isomorfisme na (Prop. 6.1)
+* $\dim(V_1 \otimes V_2) = \dim(V_1)\dim(V_2)$
+* Verband tussen wedge product, volume en determinant (Prop. 6.3)
+
+# Voor de oefeningen
+
+* Rekenen met tensoren in indexnotatie: contracties, basistransformaties, indices verhogen en verlagen
+* Kronecker-producten van matrices
+* Rekenen met wedge producten (bv. in $\mathbb{R}^3$)

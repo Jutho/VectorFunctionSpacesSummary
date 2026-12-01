@@ -1,34 +1,43 @@
 ---
-title: "Chapter 3 --- Linear operators and eigenvalues"
+title: "Hoofdstuk 3 --- Lineaire operatoren en eigenwaarden"
+description: "Projectoren, minimaalveelterm, eigenwaarden, Cayley-Hamilton, diagonalisatie, veralgemeende eigenruimten, Jordan-vorm, functies van operatoren, dynamische systemen"
+order: 3
 author: "Jutho Haegeman"
-date: "10/14/2025"
+date: "12/01/2026"
 ---
 
-# Summary
+# Samenvatting
 
-This chapter discusses general properties of vector space endomorphisms = linear operators = linear maps from a vector space to itself. Operators can be composed with themselves, giving rise to powers and polymials. This is important to then also introduce eigenvalues and eigenvectors, and finally, to generalise arbitrary scalar functions ($f:\mathbb{C}\to \mathbb{C}$) to operators/square matrices. Parts of this will be repition (projectors, eigenvalues, ...), other parts will be new (generalised eigenspaces, Jordan form, functions of operators).
+Dit hoofdstuk bestudeert lineaire operatoren: lineaire afbeeldingen van een vectorruimte naar zichzelf.
+Zulke operatoren kunnen met zichzelf samengesteld worden, wat leidt tot machten en veeltermen van operatoren, projectoren (idempotente operatoren) en annihilerende veeltermen.
+Dat vormt de basis voor eigenwaarden en eigenvectoren, de karakteristieke veelterm en de stelling van Cayley-Hamilton, diagonalisatie en de spectrale decompositie.
+Voor operatoren die niet diagonaliseerbaar zijn, gebruiken we invariante deelruimten en veralgemeende eigenruimten, wat uitmondt in de Jordan-normaalvorm.
+Tot slot veralgemenen we scalaire functies $f:\mathbb{C}\to\mathbb{C}$ naar functies van operatoren, met de matrixexponentiële als belangrijkste voorbeeld, en passen we dit toe op lineaire dynamische systemen (recurrentierelaties en differentiaalvergelijkingen).
+Een deel is herhaling (projectoren, eigenwaarden, diagonalisatie), een deel is nieuw (minimaalveelterm, veralgemeende eigenruimten, Jordan-vorm, functies van operatoren).
 
-# Not convered in class
+# Niet of minder behandeld in de les
 
-* Section 3.3.3 (Jordan normal form) was only covered to give the end result, namely the specific structure of the Jordan canonical form, without the "proof" or "recipe" of how it is obtained. You need to be able to use the Jordan form in applications, or in other theoretical constructions (like how to apply functions to it), but no proofs from section 3.3.3 need to be known.
-* Section 3.3.4 (Sensitivity of eigenvalues and eigenspaces) was covered, but only gives a flavor of the difficulties related to the study of how the Jordan normal form changes under small perturbations. It does not contain any formal results, theorems or proofs.
-* Section 3.4.3 (Derivatives of matrix functions) was not discussed at all in class, and thus does not need to be known.
-* Section 3.5 was covered, but very quickly, with as only goal for it to be used in applications and exercises (see below). There will be no theory questions from Section 3.5, but solving linear recurrence relations or differential equations is an important skill for the exercises.
+* Subsectie 3.3.3 (*Jordan canonical form*): enkel het eindresultaat, namelijk de structuur van de Jordan-normaalvorm (Stelling 3.22), werd besproken, zonder bewijs of constructie. Je moet de Jordan-vorm wel kunnen gebruiken, bv. om er een functie op toe te passen.
+* Sectie 3.5 (*Application: dynamical systems*) is enkel bedoeld voor de oefeningen en het project; er komen geen theorievragen over, maar het oplossen van lineaire recurrentierelaties en differentiaalvergelijkingen is een belangrijke vaardigheid voor de oefeningen.
 
-# Important concepts
+# Belangrijke begrippen
 
-* Projector and its relation to direct sum
-* Polynomial of a matrix, annihilating polynomial, minimal annihilating polynomial
-* Eigenvalue, eigenvector, eigenspace, spectrum, geometric multiplicity, algebraic multiplicity, characteristic polynomial, spectral decomposition (= eigenvalue decomposition = diagonalisation), spectral projector, diagonalisable versus defective matrix
-* Invariant subspace, generalised eigenspace, Jordan normal form
-* Companion matrix, eigenvectors of the companion matrix => diagonalised by Vandermonde matrix (not the generalisation for the case where eigenvalues coincide and the companion matrix is defective)
-* Structure of eigenvalues and eigenvectors for real matrices
-* Left eigenvector and its relation to the dual of the linear operator
-* Function of an operator/matrix, matrix exponential, matrix logarithm and powers
+* Projector (Def. 3.3), annihilerende veelterm en minimaalveelterm (Def. 3.4, Prop. 3.4)
+* Eigenwaarde, eigenruimte, spectrum (Def. 3.6--3.8), karakteristieke veelterm (Def. 3.9)
+* Diagonaliseerbaar versus defect (Def. 3.10), spectrale decompositie (Def. 3.11)
+* Invariante deelruimte (Def. 3.12), veralgemeende eigenruimte (Def. 3.14), Jordan-vorm
+* Functie van een operator (Def. 3.16), matrixexponentiële
 
-# For applications / exercises
+# Belangrijke resultaten
 
-* Using Cayley-Hamilton theorem
-* Computing eigenvalues and eigenvectors
-* Computing a matrix function via eigenvalue or Jordan decomposition
-* Solving an (autonomous linear) initial value problem or recurrence relation (in particular, for the higher-order scalar case: Remark 3.58 and 3.65)
+* Stelling van Cayley-Hamilton (Stelling 3.13)
+* Diagonaliseerbaar asa de minimaalveelterm enkelvoudige nulpunten heeft (Prop. 3.14)
+* Commuterende diagonaliseerbare operatoren zijn simultaan diagonaliseerbaar (Stelling 3.17)
+* Decompositie in veralgemeende eigenruimten (Stelling 3.20) en Jordan-decompositie (Stelling 3.22)
+
+# Voor de oefeningen
+
+* De stelling van Cayley-Hamilton gebruiken
+* Eigenwaarden en eigenvectoren berekenen, minimaalveelterm bepalen
+* Een matrixfunctie berekenen via de eigenwaardedecompositie of de Jordan-vorm
+* Een (autonoom lineair) beginvoorwaardeprobleem of recurrentierelatie oplossen, in het bijzonder het scalaire geval van hogere orde (Stelling 3.24 en 3.25)

@@ -1,34 +1,39 @@
 ---
-title: "Chapter 2 --- Linear maps and matrices"
+title: "Hoofdstuk 2 --- Lineaire afbeeldingen en matrices"
+description: "Kern en beeld, rang-nulliteit, matrixvoorstelling, spoor en determinant, Jacobianen, basistransformaties, duale ruimte, LU-decompositie"
+order: 2
 author: "Jutho Haegeman"
-date: "09/30/2025"
+date: "12/01/2026"
 ---
 
-# Summary
+# Samenvatting
 
-This chapter discusses general properties of vector space homomorphisms = linear maps, and in particular their representation as matrices in the case of finite-dimensional vector spaces. Most of this chapter should be repition, some parts are probably new (linear functionals and dual space, antilinear maps, determinants and inverses of block matrices). This chapter contains several important general concepts that you need to be able to actively use for both the theory and exercise exam.
+Dit hoofdstuk bespreekt de algemene eigenschappen van vectorruimtehomomorfismen, oftewel lineaire afbeeldingen, en in het bijzonder hun voorstelling als matrices wanneer de ruimten eindig-dimensionaal zijn.
+Veel is herhaling (kern, beeld, rang, matrixbewerkingen, determinant, inverse, basistransformaties, stelsels van lineaire vergelijkingen), maar enkele onderdelen zijn wellicht nieuw: de determinant als volume(verandering) en de Jacobiaan bij substituties in meervoudige integralen, Jacobi's formule voor de afgeleide van een determinant, en vooral lineaire functionalen, de duale ruimte en de duale afbeelding.
+Dit hoofdstuk bevat verschillende algemene concepten die je actief moet kunnen gebruiken, zowel in de theorie als in de oefeningen.
 
-# Not convered in class
+# Niet of minder behandeld in de les
 
-Section 2.5.4 (Double dual space) and Section 2.7.3 (Conjugate vector space) have not been covered in class.
+Alles uit de simpele versie kwam in de les aan bod.
 
-# Important concepts
+# Belangrijke begrippen
 
-* Linear map, property of linearity ($=$ additivity + homogeneity), composition, identity
-* Kernel ($=$ null space), image ($=$ range), rank, nullity
-* Matrix, matrix representation of a linear map
-* Linear extensions
-* Matrix multiplication, transpose, hermitian conjugate, (anti)symmetric and (anti)Hermitian matrix
-* Determinant (Leibniz formula) and trace
-* Adjugate and inverse matrix, singular matrix ($=$ zero determinant) and nonsingular matrix
-* Jacobi's formula for the derivative of a determinant
-* General linear group ($=$ invertible matrices), basis transform $=$ similarity transform
-* Linear functional, dual space ($=$ linear functionals), basis transform of linear functional, dual linear map ($\cong$ matrix transpose)
-* Interpretation of complex linear maps and vice versa; antilinear map
-* System of linear equations, homogeneous and inhomogeneous, over- and underdetermined, upper and lower triangular matrix, LU decomposition
-* Block matrices, block-LDU decomposition and Schur complements, Sherman-Morrison-Woodbury identity
+* Lineaire afbeelding (Def. 2.1), kern, beeld en rang (Def. 2.2--2.3)
+* Matrixvoorstelling van een lineaire afbeelding (Def. 2.4)
+* Spoor en determinant (Def. 2.10--2.11), inverse matrix
+* Basistransformatie = gelijkvormigheidstransformatie (Def. 2.17)
+* Duale ruimte (Def. 2.21), duale basis en duale lineaire afbeelding (Def. 2.22)
+* LU-decompositie
 
-# For applications / exercises
+# Belangrijke resultaten
 
-* Computing determinant of jacobian for integration measures
-* Using Gaussian elemination, Schur complements, Sherman-Morrison-Woodbury formula
+* Rang-nulliteitsstelling (Stelling 2.11)
+* $\det(AB) = \det(A)\det(B)$ (Stelling 2.20); de determinant als volume en de Jacobiaan bij substituties (subsectie 2.4.2)
+* Jacobi's formule (Prop. 2.26)
+* Spoor en determinant zijn basisonafhankelijk (Prop. 2.28)
+
+# Voor de oefeningen
+
+* Determinant van de Jacobiaan berekenen bij integratiematen en substituties (subsectie 2.4.2), bv. voor meerdimensionale Gaussische integralen (Vb. 2.18--2.19)
+* Werken met de duale ruimte en de duale basis; transformatie van vectoren en functionalen onder een basistransformatie
+* Gausseliminatie en LU-decompositie

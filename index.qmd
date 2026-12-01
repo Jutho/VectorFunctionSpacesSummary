@@ -1,17 +1,37 @@
 ---
-title: "Vector and Function Spaces -- Summary"
+title: "Vector- en functieruimten -- Samenvatting"
 listing:
   contents: "chapters"
-  sort: "title asc"
+  sort: "order asc"
   type: table
+  fields: [title, description]
+  field-display-names:
+    title: "Hoofdstuk"
+    description: "Kernwoorden"
 ---
 
-For every chapter of the lecture notes "Vector- and function spaces", this document lists the following items:
+Deze website is een **studiehulp** bij de cursusnota's *Vector and Function Spaces* (academiejaar 2026–2027).
+Ze vervangt de nota's niet, maar helpt je om je weg te vinden in de leerstof: wat is de rode draad van elk hoofdstuk, welke begrippen en resultaten staan centraal, en wat in de les niet of minder aan bod kwam.
 
-1. A brief summary
+## Welke versie van de nota's?
 
-2. Not covered in class: sections which we have not or only briefly covered, and are not part of the exam (neither theory nor exercise). 
+* Alle nummers (secties, definities, stellingen, proposities, ...) verwijzen naar de **simpele versie van versie 6** van de nota's (27 november 2026). Dat is de versie die je moet kennen; ook de slides volgen die versie.
+* De **gevorderde versie** bevat bijkomende secties, subsecties en opmerkingen. Die zijn daar aangeduid met een ster (★) en behoren **niet tot de leerstof**. Opgelet: omdat de gevorderde versie extra (sub)secties bevat, verschuift de nummering daar. Gebruik dus de simpele versie als referentie.
 
-3. Important concepts: these mostly correspond to definitions, sometimes the definition is hidden inside a proposition or theorem. You do not need to know the literal definition, but you should be able to understand and use this term or concept correctly, both for theory and exercise.
+## Het examen
 
-4. Additional topics for applications / exercises: what you need to know for the exercises, in particular if it is additional material that you do not need to know for theory
+Het examen is **openboek**: je hoeft dus geen definities of bewijzen van buiten te kennen.
+Wat wél telt, is dat je de begrippen begrijpt, ze correct kan gebruiken, de juiste resultaten kan terugvinden en toepassen, en de redeneringen in de bewijzen kan volgen en uitleggen.
+De lijsten met "belangrijke begrippen" en "belangrijke resultaten" hieronder zijn dus geen lijsten om van buiten te leren, maar een overzicht van wat je vlot moet kunnen hanteren.
+
+## Opbouw van elke pagina
+
+Voor elk hoofdstuk vind je:
+
+1. **Samenvatting**: de rode draad van het hoofdstuk.
+2. **Niet of minder behandeld in de les**: delen van de simpele versie die in de les niet of slechts kort aan bod kwamen, of waarvoor het bewijs niet belangrijk is.
+3. **Belangrijke begrippen**: de concepten die je moet begrijpen en correct moet kunnen gebruiken, met het nummer van de definitie in de nota's.
+4. **Belangrijke resultaten**: de centrale stellingen en proposities, met hun nummer.
+5. **Voor de oefeningen**: wat je specifiek moet kunnen toepassen in de oefeningen.
+
+## Hoofdstukken
