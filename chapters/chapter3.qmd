@@ -18,6 +18,7 @@ Een deel is herhaling (projectoren, eigenwaarden, diagonalisatie), een deel is n
 # Niet of minder behandeld in de les
 
 * Subsectie 3.3.3 (*Jordan canonical form*): enkel het eindresultaat, namelijk de structuur van de Jordan-normaalvorm (Stelling 3.22), werd besproken, zonder bewijs of constructie. Je moet de Jordan-vorm wel kunnen gebruiken, bv. om er een functie op toe te passen.
+* Subsectie 3.3.4 (*Related eigenvalue problems*) werd niet uitgebreid behandeld; in het bijzonder werd de relatie tussen linker en rechter eigenvectoren in het geval van Jordanblokken niet in detail uitgelegd.
 * Sectie 3.5 (*Application: dynamical systems*) is enkel bedoeld voor de oefeningen en het project; er komen geen theorievragen over, maar het oplossen van lineaire recurrentierelaties en differentiaalvergelijkingen is een belangrijke vaardigheid voor de oefeningen.
 
 # Belangrijke begrippen

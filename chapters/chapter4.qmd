@@ -44,6 +44,5 @@ Alles uit de simpele versie kwam in de les aan bod. Sectie 4.2 (*Banach spaces*)
 
 * Normen berekenen
 * Ongelijkheden tussen de standaard $p$-normen bewijzen, of geïnduceerde normen van matrices berekenen
-* Het conditiegetal gebruiken om de gevoeligheid van een lineair stelsel in te schatten
 
 Dit hoofdstuk dient verder vooral een theoretisch doel: het legt de basis voor hoofdstuk 5 en de functieruimten in hoofdstuk 8.
