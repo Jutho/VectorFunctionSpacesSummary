@@ -1,9 +1,9 @@
 ---
 title: "Hoofdstuk 6 --- Multilineaire algebra"
-description: "Tensorproduct en universele eigenschap, tensoren en indexnotatie, inwendig product op tensorproducten, tensoralgebra, wedge product en exterieure algebra"
+description: "Tensorproduct en universele eigenschap, tensoren en indexnotatie, inwendig product op tensorproducten"
 order: 6
 author: "Jutho Haegeman"
-date: "12/01/2026"
+date: "12/02/2026"
 ---
 
 # Samenvatting
@@ -13,11 +13,10 @@ Dit hoofdstuk construeert een nieuwe vectorruimte, het tensorproduct $V_1 \otime
 Die eigenschap (de universele eigenschap) legt het tensorproduct op isomorfisme na vast; een formele constructie toont aan dat het ook bestaat.
 Vectoren, lineaire functionalen, lineaire afbeeldingen en bilineaire vormen worden zo allemaal tensoren, die we in een basis met indexnotatie (of bra-ketnotatie, of tensordiagrammen) kunnen beschrijven, inclusief hun transformatie onder basistransformaties en tensoroperaties zoals contractie.
 Vervolgens bekijken we het inwendig product op een tensorproduct van inwendig productruimten, het verhogen en verlagen van indices, en het tensorproduct van (oneindig-dimensionale) Hilbertruimten, zoals functies van twee variabelen.
-Tot slot bestuderen we de tensoralgebra, symmetrie onder permutatie van indices, en in het bijzonder antisymmetrische tensoren: het wedge product en de exterieure algebra, met het verband met volume, oriëntatie en de determinant.
 
 # Niet of minder behandeld in de les
 
-Alles uit de simpele versie kwam in de les aan bod. In sectie 6.3 moeten de definitie van de exterieure algebra (Def. 6.8) en het begrip Hodge-dualiteit (het verband tussen $\Lambda^p(V)$ en $\Lambda^{n-p}(V)$, bv. het vectorproduct in $\mathbb{R}^3$) niet gekend zijn.
+Sectie 6.3 (*Tensor algebra and exterior products*) moet niet gekend zijn; hieruit komen geen vragen.
 
 # Belangrijke begrippen
 
@@ -25,16 +24,13 @@ Alles uit de simpele versie kwam in de les aan bod. In sectie 6.3 moeten de defi
 * Tensorproduct van lineaire afbeeldingen (Def. 6.3), Kronecker-product
 * Tensoren, indexnotatie en contractie; basistransformaties van tensoren
 * Inwendig product op een tensorproduct; indices verhogen en verlagen
-* Antisymmetrische tensoren (Def. 6.5) en wedge product (Def. 6.7)
 
 # Belangrijke resultaten
 
 * Het tensorproduct is uniek op isomorfisme na (Prop. 6.1)
 * $\dim(V_1 \otimes V_2) = \dim(V_1)\dim(V_2)$
-* Verband tussen wedge product, volume en determinant (Prop. 6.3)
 
 # Voor de oefeningen
 
 * Rekenen met tensoren in indexnotatie: contracties, basistransformaties, indices verhogen en verlagen
 * Kronecker-producten van matrices
-* Rekenen met wedge producten (bv. in $\mathbb{R}^3$)

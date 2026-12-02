@@ -40,5 +40,5 @@ Hoofdstuk 5 is een van de belangrijkste hoofdstukken van de cursus en werd volle
 # Voor de oefeningen
 
 * Inwendige producten berekenen en Gram-Schmidt toepassen, bv. met een aangepast inwendig product of voor functies in een functieruimte
-* Orthogonale projecties en kleinste-kwadratenoplossingen berekenen
+* Orthogonale projecties berekenen
 * De eigenschappen van zelftoegevoegde, unitaire en normale operatoren kennen en gebruiken

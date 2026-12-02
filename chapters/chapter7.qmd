@@ -37,4 +37,4 @@ Alles uit de simpele versie kwam in de les aan bod. De numerieke illustraties bi
 
 # Voor de oefeningen
 
-De technieken uit dit hoofdstuk zijn vooral relevant voor numeriek werk in lineaire algebra (zie ook *Python for Scientists*), maar af en toe kan er een oefening met pen en papier voorkomen, bv. een SVD, pseudo-inverse of Schur-decompositie van een kleine matrix, of het diagonaliseren van een circulante matrix met de DFT.
+De technieken uit dit hoofdstuk zijn vooral relevant voor numeriek werk in lineaire algebra (zie ook *Python for Scientists*). Er werden geen oefeningen gemaakt waarin een Schur-decompositie of een singuliere waardendecompositie met de hand uitgerekend wordt.
